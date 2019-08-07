@@ -25,7 +25,7 @@ and wrapped with neat interfaces between the components executing these three st
 **Cultural Debt** cannot be ignored, since success of software development process also requires good communication between team members who are responsible for different phases of the process. It is crucial that the whole team owns a shared mental model regarding the final product. However, the goals of ML experts usually diverge from the goals of the software/systems engineers. The main reason behind cultural debt is that these two groups of professionals come from dierent disciplines having expertise in different fields.
 
 **References:**
-**[1] ** Sculley et al.: Hidden technical debt in machine learning systems. In: Proceedings of 28th International Conference on Neural Information Processing Systems, pp.2503-2511. MIT Press, Montreal, Canada (2015).
+**[1]** Sculley et al.: Hidden technical debt in machine learning systems. In: Proceedings of 28th International Conference on Neural Information Processing Systems, pp.2503-2511. MIT Press, Montreal, Canada (2015).
 **[2] ** Amershi et al., Software engineering for machine learning. In: International Conference on Software Engineering (ICSE 2019), Software Engineering in Practice track Proceedings, IEEE Computer Society, Montreal, Canada (2019).
 **[3]** Zheng, A. The challenges of building machine learning tools for the masses.in: SE4ML: Software Engineering for Machine Learning (NIPS 2014 Workshop).
 
