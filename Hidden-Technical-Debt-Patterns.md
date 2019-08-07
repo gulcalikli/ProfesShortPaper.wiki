@@ -1,1 +1,5 @@
+Below Hidden Technical Debt (HTD) patterns in the framework proposed by Sculley et al. [1] have been explained. HTD patterns explained consist of only the patterns that have the potential to emerge during prototyping state of ML software (i.e., in ML prototypes). For sake of simplicity, we call those patterns prototype-level patterns. There are also HTD patterns that emerge in ML systems after deployment. For complete list of HTD patterns, you can refer to the original paper by Sculley et al.[1].   
+
+## **Prototype-level HTD Patterns:**
+
 **Entanglement** occurs due to many possible ways to tweak an ML algorithm such as adding or removing feature(s), or making changes in hyper-parameter settings, convergence thresholds, data sampling methods, learning settings and data selection. Changing any of these might lead to changes in the resulting ML model that are dicult to trace. Such entanglement makes debugging of implementations of ML algorithms quite challenging.
